@@ -1,0 +1,20 @@
+:PROPERTIES:
+:ID: e0334037-3939-40a7-9386-3e84f44fee68
+:END:
+#+title: datascript — Project dashboard
+#+filetags: :src:project:todo:
+#+TODO: TODO(t) DOING(i) BLOCKED(b) | DONE(d) CANCELLED(c)
+#+startup: overview
+
+[[id:627dd3c7-60d2-486f-878d-3519dbb8b07d][All projects]] · [[file:./][Project directory]]
+
+#+BEGIN: toko-kanban
+[[toko:tk-board-e0334037-3939-40a7-9386-3e84f44fee68][Open Kanban]] · [[toko:tk-board-627dd3c7-60d2-486f-878d-3519dbb8b07d][Parent]] · [[toko:tk-board-627dd3c7-60d2-486f-878d-3519dbb8b07d][src]]
+
+
+| TODO | DOING | BLOCKED | DONE | CANCELLED |
+|---+---+---+---+---|
+#+END:
+* Tasks
+
+* Notes
